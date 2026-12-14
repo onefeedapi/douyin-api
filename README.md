@@ -9,6 +9,8 @@ Compare comments per thousand views on recent videos. 用每千次播放的评�
 Python 3.9+ · No key or installation required. All demo records are synthetic.
 
 ```sh
+git clone https://github.com/onefeedapi/douyin-api.git
+cd douyin-api
 python3 report.py
 python3 -m unittest
 ```
@@ -53,7 +55,7 @@ Use `python3 report.py --input private/page.json` to analyze a saved OneFeedAPI 
 Install the [Python SDK](https://github.com/onefeedapi/onefeedapi-python) and set ONEFEED_API_KEY in your local secret manager. Check [current pricing](https://onefeedapi.com/pricing/?utm_source=github&utm_medium=referral&utm_campaign=douyin-api) first. Replace the example input with a public search term.
 
 ```sh
-python3 -m pip install git+https://github.com/onefeedapi/onefeedapi-python.git@ab7b2e8
+python3 -m pip install onefeedapi
 python3 report.py --live "城市骑行" --max-price 0.02
 ```
 
