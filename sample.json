@@ -1,0 +1,23 @@
+{
+  "code": "ok",
+  "data": {
+    "items": [
+      {
+        "id": "01",
+        "metrics": {
+          "views": 2000,
+          "comments": 30
+        }
+      },
+      {
+        "id": "02",
+        "metrics": {
+          "comments": 6
+        }
+      }
+    ]
+  },
+  "page": {
+    "has_more": false
+  }
+}
