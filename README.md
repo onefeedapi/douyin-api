@@ -1,8 +1,12 @@
-# Douyin API · 抖音视频互动分析
+# 抖音视频搜索 API 与评论互动分析 · Douyin video search API and comments per 1,000 views
+
+[中文教程](README.zh-CN.md) · [English guide](README.en.md)
+
+[免费注册并领取试用额度](https://onefeedapi.com/console/?utm_source=github&utm_medium=referral&utm_campaign=douyin-api&utm_content=readme_zh) · [查看定价](https://onefeedapi.com/zh/pricing/?utm_source=github&utm_medium=referral&utm_campaign=douyin-api&utm_content=readme_zh) · [Sign up for trial credit](https://onefeedapi.com/en/console/?utm_source=github&utm_medium=referral&utm_campaign=douyin-api&utm_content=readme_en) · [Pricing](https://onefeedapi.com/pricing/?utm_source=github&utm_medium=referral&utm_campaign=douyin-api&utm_content=readme_en)
 
 Compare comments per thousand views on recent videos. 用每千次播放的评论数比较视频。播放数为零或不可用时不推算。
 
-[中文接口说明](https://onefeedapi.com/zh/apis/douyin/videos/search/?utm_source=github&utm_medium=referral&utm_campaign=douyin-api) · [API reference](https://onefeedapi.com/apis/douyin/videos/search/?utm_source=github&utm_medium=referral&utm_campaign=douyin-api) · [Console](https://onefeedapi.com/console/?utm_source=github&utm_medium=referral&utm_campaign=douyin-api)
+[中文接口说明](https://onefeedapi.com/zh/apis/douyin/videos/search/?utm_source=github&utm_medium=referral&utm_campaign=douyin-api) · [API reference](https://onefeedapi.com/apis/douyin/videos/search/?utm_source=github&utm_medium=referral&utm_campaign=douyin-api)
 
 ## 本地运行 · Offline demo
 
