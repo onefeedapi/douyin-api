@@ -2,6 +2,9 @@
 
 [English](README.en.md) · [OneFeedAPI](README.md)
 
+想连续观察同一账号？用[达人作品追踪](https://github.com/onefeedapi/douyin-creator-library)保存两期清单，再用[评论增量导出](https://github.com/onefeedapi/douyin-comment-inbox)核对新问题。多个话题下的同一作品只需分析一次，见[话题交集样例](https://github.com/onefeedapi/creator-desk/tree/main/hashtag-overlap)。
+
+
 搜索同一关键词的最新视频时，先看播放量是否存在。样例 01 有 2,000 次播放、30 条评论，每千次播放对应 15 条评论。样例 02 缺少播放量，脚本保留空值。
 
 ## [抖音博主作品清单](https://onefeedapi.com/zh/apis/douyin/users/videos/list/?utm_source=github&utm_medium=referral&utm_campaign=douyin-api&utm_content=videos)

@@ -2,6 +2,9 @@
 
 [简体中文](README.zh-CN.md) · [OneFeedAPI](README.md)
 
+For repeat checks, compare two [creator snapshots](https://github.com/onefeedapi/douyin-creator-library) and isolate [new comments](https://github.com/onefeedapi/douyin-comment-inbox). Check [hashtag overlap](https://github.com/onefeedapi/creator-desk/tree/main/hashtag-overlap) to avoid processing the same clip twice.
+
+
 Review recent videos for one query. The first example has 30 comments over 2,000 views, or 15 per thousand. The second lacks a view count, so it stays unranked. The script computes the ratio locally.
 
 ## [Douyin creator archive](https://onefeedapi.com/apis/douyin/users/videos/list/?utm_source=github&utm_medium=referral&utm_campaign=douyin-api&utm_content=videos)

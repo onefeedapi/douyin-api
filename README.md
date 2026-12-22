@@ -2,6 +2,11 @@
 
 [中文教程](README.zh-CN.md) · [English guide](README.en.md)
 
+想连续观察同一账号？用[达人作品追踪](https://github.com/onefeedapi/douyin-creator-library)保存两期清单，再用[评论增量导出](https://github.com/onefeedapi/douyin-comment-inbox)核对新问题。多个话题下的同一作品只需分析一次，见[话题交集样例](https://github.com/onefeedapi/creator-desk/tree/main/hashtag-overlap)。
+
+For repeat checks, compare two [creator snapshots](https://github.com/onefeedapi/douyin-creator-library) and isolate [new comments](https://github.com/onefeedapi/douyin-comment-inbox). Check [hashtag overlap](https://github.com/onefeedapi/creator-desk/tree/main/hashtag-overlap) to avoid processing the same clip twice.
+
+
 [免费注册并领取试用额度](https://onefeedapi.com/console/?utm_source=github&utm_medium=referral&utm_campaign=douyin-api&utm_content=readme_zh) · [查看定价](https://onefeedapi.com/zh/pricing/?utm_source=github&utm_medium=referral&utm_campaign=douyin-api&utm_content=readme_zh) · [Sign up for trial credit](https://onefeedapi.com/en/console/?utm_source=github&utm_medium=referral&utm_campaign=douyin-api&utm_content=readme_en) · [Pricing](https://onefeedapi.com/pricing/?utm_source=github&utm_medium=referral&utm_campaign=douyin-api&utm_content=readme_en)
 
 Compare comments per thousand views on recent videos. 用每千次播放的评论数比较视频。播放数为零或不可用时不推算。
