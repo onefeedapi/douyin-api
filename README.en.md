@@ -4,6 +4,36 @@
 
 Review recent videos for one query. The first example has 30 comments over 2,000 views, or 15 per thousand. The second lacks a view count, so it stays unranked. The script computes the ratio locally.
 
+## [Douyin creator archive](https://onefeedapi.com/apis/douyin/users/videos/list/?utm_source=github&utm_medium=referral&utm_campaign=douyin-api&utm_content=videos)
+
+Use the profile identifier. A pinned video can appear twice. Keep the first snapshot per video and leave unavailable views blank. Four sample records across two pages produce three rows.
+
+```sh
+cd examples/videos
+python3 runner.py --steps 1
+python3 runner.py
+python3 -m unittest -q
+```
+
+Offline by default. See ~/.onefeedapi-examples/douyin-api-videos/demo. To opt in, set ONEFEED_API_KEY and replace id in a copy of input.json named own.json. Cap per page $0.002. Repeat the same command to resume. Expired cursors stop the export.
+
+`python3 runner.py --live --run batch01 --input own.json --budget 0.004 --steps 2`
+
+## [Douyin video comments](https://onefeedapi.com/apis/douyin/videos/comments/list/?utm_source=github&utm_medium=referral&utm_campaign=douyin-api&utm_content=comments)
+
+Keep identical questions from different commenters. Only collapse repeated comment IDs across pages. Four sample records across two pages produce three rows.
+
+```sh
+cd examples/comments
+python3 runner.py --steps 1
+python3 runner.py
+python3 -m unittest -q
+```
+
+Offline by default. See ~/.onefeedapi-examples/douyin-api-comments/demo. To opt in, set ONEFEED_API_KEY and replace id in a copy of input.json named own.json. Cap per page $0.002. Repeat the same command to resume. Expired cursors stop the export.
+
+`python3 runner.py --live --run batch01 --input own.json --budget 0.004 --steps 2`
+
 ## Try the example and check the result
 
 Run from the repository root.

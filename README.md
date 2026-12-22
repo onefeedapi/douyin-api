@@ -8,6 +8,36 @@ Compare comments per thousand views on recent videos. 用每千次播放的评�
 
 [中文接口说明](https://onefeedapi.com/zh/apis/douyin/videos/search/?utm_source=github&utm_medium=referral&utm_campaign=douyin-api) · [API reference](https://onefeedapi.com/apis/douyin/videos/search/?utm_source=github&utm_medium=referral&utm_campaign=douyin-api)
 
+## [抖音博主作品清单](https://onefeedapi.com/zh/apis/douyin/users/videos/list/?utm_source=github&utm_medium=referral&utm_campaign=douyin-api&utm_content=videos)
+
+用主页中的用户标识，不能填展示名。置顶视频可能在后续页再次出现，按作品 ID 去重。播放量缺失保留空白。 示例两页 4 条输入去重后输出 3 条。
+
+```sh
+cd examples/videos
+python3 runner.py --steps 1
+python3 runner.py
+python3 -m unittest -q
+```
+
+默认离线，结果在用户目录 .onefeedapi-examples/douyin-api-videos/demo。真实采集需自行设置 ONEFEED_API_KEY，复制 input.json 为 own.json 并替换 id。每页上限 $0.002，两页最多 $0.004。用相同命令续取，游标过期会停止。
+
+`python3 runner.py --live --run batch01 --input own.json --budget 0.004 --steps 2`
+
+## [抖音视频评论导出](https://onefeedapi.com/zh/apis/douyin/videos/comments/list/?utm_source=github&utm_medium=referral&utm_campaign=douyin-api&utm_content=comments)
+
+同一句“哪里买”出现在两条不同评论里，应保留两条。翻页重复的是评论 ID，不能按文本去重。 示例两页 4 条输入去重后输出 3 条。
+
+```sh
+cd examples/comments
+python3 runner.py --steps 1
+python3 runner.py
+python3 -m unittest -q
+```
+
+默认离线，结果在用户目录 .onefeedapi-examples/douyin-api-comments/demo。真实采集需自行设置 ONEFEED_API_KEY，复制 input.json 为 own.json 并替换 id。每页上限 $0.002，两页最多 $0.004。用相同命令续取，游标过期会停止。
+
+`python3 runner.py --live --run batch01 --input own.json --budget 0.004 --steps 2`
+
 ## 本地运行 · Offline demo
 
 Python 3.9+ · No key or installation required. All demo records are synthetic.
