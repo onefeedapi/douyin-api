@@ -13,6 +13,31 @@ Compare comments per thousand views on recent videos. 用每千次播放的评�
 
 [中文接口说明](https://onefeedapi.com/zh/apis/douyin/videos/search/?utm_source=github&utm_medium=referral&utm_campaign=douyin-api) · [API reference](https://onefeedapi.com/apis/douyin/videos/search/?utm_source=github&utm_medium=referral&utm_campaign=douyin-api)
 
+<!-- task-install -->
+
+## 播放量核对 · Reconcile a video batch
+
+[查看技能说明 · Review instructions](https://github.com/onefeedapi/skills/tree/main/douyin-batch-metrics)
+
+```sh
+npx skills add onefeedapi/skills --skill douyin-batch-metrics
+```
+
+只用已有样本。请求 A、B、C，结果顺序 C、A，A 播放为零。按原编号还原，明确 B 缺失、A 为零。
+
+Match returned IDs C and A to the requested order A, B, C. Preserve zero plays for A. B is missing. Do not retry it.
+
+<details>
+<summary>其他任务 · Choose one command</summary>
+
+[抖音直播间开播状态核对 · douyin-live-check](https://github.com/onefeedapi/skills/tree/main/douyin-live-check)
+
+`npx skills add onefeedapi/skills --skill douyin-live-check`
+
+</details>
+
+<!-- /task-install -->
+
 ## [抖音博主作品清单](https://onefeedapi.com/zh/apis/douyin/users/videos/list/?utm_source=github&utm_medium=referral&utm_campaign=douyin-api&utm_content=videos)
 
 用主页中的用户标识，不能填展示名。置顶视频可能在后续页再次出现，按作品 ID 去重。播放量缺失保留空白。 示例两页 4 条输入去重后输出 3 条。

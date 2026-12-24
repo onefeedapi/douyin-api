@@ -7,6 +7,29 @@ For repeat checks, compare two [creator snapshots](https://github.com/onefeedapi
 
 Review recent videos for one query. The first example has 30 comments over 2,000 views, or 15 per thousand. The second lacks a view count, so it stays unranked. The script computes the ratio locally.
 
+<!-- task-install -->
+
+## Reconcile a video batch
+
+[Review instructions](https://github.com/onefeedapi/skills/tree/main/douyin-batch-metrics)
+
+```sh
+npx skills add onefeedapi/skills --skill douyin-batch-metrics
+```
+
+Match returned IDs C and A to the requested order A, B, C. Preserve zero plays for A. B is missing. Do not retry it.
+
+<details>
+<summary>Other tasks — choose one command</summary>
+
+[douyin-live-check](https://github.com/onefeedapi/skills/tree/main/douyin-live-check)
+
+`npx skills add onefeedapi/skills --skill douyin-live-check`
+
+</details>
+
+<!-- /task-install -->
+
 ## [Douyin creator archive](https://onefeedapi.com/apis/douyin/users/videos/list/?utm_source=github&utm_medium=referral&utm_campaign=douyin-api&utm_content=videos)
 
 Use the profile identifier. A pinned video can appear twice. Keep the first snapshot per video and leave unavailable views blank. Four sample records across two pages produce three rows.

@@ -7,6 +7,29 @@
 
 搜索同一关键词的最新视频时，先看播放量是否存在。样例 01 有 2,000 次播放、30 条评论，每千次播放对应 15 条评论。样例 02 缺少播放量，脚本保留空值。
 
+<!-- task-install -->
+
+## 播放量核对
+
+[查看技能说明](https://github.com/onefeedapi/skills/tree/main/douyin-batch-metrics)
+
+```sh
+npx skills add onefeedapi/skills --skill douyin-batch-metrics
+```
+
+只用已有样本。请求 A、B、C，结果顺序 C、A，A 播放为零。按原编号还原，明确 B 缺失、A 为零。
+
+<details>
+<summary>其他任务，按需选择一条命令</summary>
+
+[抖音直播间开播状态核对](https://github.com/onefeedapi/skills/tree/main/douyin-live-check)
+
+`npx skills add onefeedapi/skills --skill douyin-live-check`
+
+</details>
+
+<!-- /task-install -->
+
 ## [抖音博主作品清单](https://onefeedapi.com/zh/apis/douyin/users/videos/list/?utm_source=github&utm_medium=referral&utm_campaign=douyin-api&utm_content=videos)
 
 用主页中的用户标识，不能填展示名。置顶视频可能在后续页再次出现，按作品 ID 去重。播放量缺失保留空白。 示例两页 4 条输入去重后输出 3 条。
