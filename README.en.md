@@ -2,6 +2,20 @@
 
 [简体中文](README.zh-CN.md) · [OneFeedAPI](README.md)
 
+## Compare Douyin clips with different reach
+
+From the repository root, run this offline check with Python 3. No key or network access is needed.
+
+```sh
+python3 report.py --input sample.json
+```
+
+The first video received 30 comments across 2,000 views. The report shows 15 comments per 1,000 views. The second clip has six comments but no view count. Leave its rate blank and exclude it from a ranking.
+
+For a spreadsheet, open [sample.json](sample.json) in the [Chrome exporter](https://github.com/onefeedapi/social-data-exporter) and save CSV. The extension exports the original fields after ID deduplication. Python computes the report above.
+
+[API parameters and pricing](https://onefeedapi.com/apis/douyin/videos/search/) · Apify listings (availability varies) · [Trend list](https://apify.com/onefeedapi/douyin-trends) · [Video links](https://apify.com/onefeedapi/douyin-video-media-links)
+
 For repeat checks, compare two [creator snapshots](https://github.com/onefeedapi/douyin-creator-library) and isolate [new comments](https://github.com/onefeedapi/douyin-comment-inbox). Check [hashtag overlap](https://github.com/onefeedapi/creator-desk/tree/main/hashtag-overlap) to avoid processing the same clip twice.
 
 

@@ -2,6 +2,8 @@
 
 [English](README.en.md) · [OneFeedAPI](README.md)
 
+[Export sample.json to CSV in Chrome · 离线导出表格](https://github.com/onefeedapi/social-data-exporter)
+
 想连续观察同一账号？用[达人作品追踪](https://github.com/onefeedapi/douyin-creator-library)保存两期清单，再用[评论增量导出](https://github.com/onefeedapi/douyin-comment-inbox)核对新问题。多个话题下的同一作品只需分析一次，见[话题交集样例](https://github.com/onefeedapi/creator-desk/tree/main/hashtag-overlap)。
 
 
